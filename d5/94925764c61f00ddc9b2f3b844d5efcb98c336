@@ -1,0 +1,19 @@
+version.php
+  s_9228916078e8cb::t_e8462a2de714b0 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d594925764c61f00ddc9b2f3b844d5efcb98c336",
+  "prompts": {},
+  "sessions": {
+    "s_9228916078e8cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2327d-008a-7250-8107-5b5c236beb98",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "DrMachiavel <DrMachiavel@users.noreply.github.com>"
+    }
+  }
+}
